@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./mystery.css";
 
 export const metadata: Metadata = {
   title: "i cs you | ห้องแลปแห่งความฝัน",
